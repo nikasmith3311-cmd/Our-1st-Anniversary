@@ -1,0 +1,522 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap');
+
+
+/* =========================
+   GENERAL
+   ========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+
+    color: #26352b;
+
+    font-family: "Caveat", cursive;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(92, 56, 112, 0.15),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(22, 73, 48, 0.15),
+            transparent 25%
+        ),
+
+        #eee9df;
+}
+
+
+/* =========================
+   OPENING PAGE
+   ========================= */
+
+.hero {
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    padding: 50px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #f4f0e7 0px,
+            #f4f0e7 31px,
+            #cbd5d0 32px,
+            #f4f0e7 33px
+        );
+}
+
+
+/* Notebook margin line */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: 12%;
+
+    width: 2px;
+
+    background: rgba(145, 48, 60, 0.35);
+}
+
+
+/* Notebook hearts */
+
+.hero::after {
+    content: "♥  ♡  ♥";
+
+    position: absolute;
+
+    top: 35px;
+
+    right: 45px;
+
+    color: #a83248;
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+
+    transform: rotate(8deg);
+}
+
+
+/* =========================
+   DATE
+   ========================= */
+
+.date {
+    color: #60447a;
+
+    font-size: 20px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+    transform: rotate(-1deg);
+}
+
+
+/* =========================
+   MAIN TITLE
+   ========================= */
+
+.hero h1 {
+    color: #174b32;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 72px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    max-width: 850px;
+
+    width: 100%;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    transform: rotate(-1deg);
+
+    text-shadow:
+        2px 2px 0 rgba(96, 68, 122, 0.12);
+}
+
+
+/* =========================
+   SUBTITLE
+   ========================= */
+
+.subtitle {
+    color: #594d58;
+
+    font-size: 25px;
+
+    margin-top: 25px;
+
+    margin-bottom: 20px;
+
+    transform: rotate(1deg);
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+.button {
+    margin-top: 18px;
+
+    padding: 12px 30px;
+
+    border: 2px solid #174b32;
+
+    border-radius: 8px;
+
+    background: #eee8d8;
+
+    color: #174b32;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 23px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        3px 4px 0 #60447a;
+
+    transition: 0.2s ease;
+
+    transform: rotate(-1deg);
+}
+
+
+.button:hover {
+    background: #e5dbea;
+
+    transform:
+        rotate(1deg)
+        translateY(-3px);
+
+    box-shadow:
+        5px 6px 0 #a83248;
+}
+
+
+/* =========================
+   POPUP BACKGROUND
+   ========================= */
+
+.popup {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+
+    background: rgba(30, 27, 31, 0.65);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: 0.3s ease;
+}
+
+
+.popup.show {
+    opacity: 1;
+
+    visibility: visible;
+}
+
+
+/* =========================
+   LETTER
+   ========================= */
+
+.popup-content {
+    position: relative;
+
+    width: 90%;
+
+    max-width: 760px;
+
+    max-height: 85vh;
+
+    overflow-y: auto;
+
+    box-sizing: border-box;
+
+    padding: 65px 70px 70px 90px;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #fffdf5 0px,
+            #fffdf5 31px,
+            #cbd5d0 32px,
+            #fffdf5 33px
+        );
+
+    border-radius: 3px;
+
+    border: 1px solid #d4cec1;
+
+    box-shadow:
+        8px 10px 0 rgba(96, 68, 122, 0.25),
+        0 20px 60px rgba(0, 0, 0, 0.35);
+
+    transform:
+        rotate(-1deg)
+        scale(0.85);
+
+    transition: 0.35s ease;
+}
+
+
+.popup.show .popup-content {
+    transform:
+        rotate(-1deg)
+        scale(1);
+}
+
+
+/* Notebook red margin */
+
+.popup-content::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: 55px;
+
+    width: 2px;
+
+    background: rgba(168, 50, 72, 0.35);
+}
+
+
+/* =========================
+   LETTER HEADING
+   ========================= */
+
+.popup-content h2 {
+    color: #60447a;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 43px;
+
+    margin-top: 0;
+
+    margin-bottom: 30px;
+
+    transform: rotate(-1deg);
+}
+
+
+/* =========================
+   LETTER TEXT
+   ========================= */
+
+.letter-text {
+    text-align: left;
+}
+
+
+.letter-text p {
+    color: #29382e;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    letter-spacing: 0.2px;
+
+    margin-top: 0;
+
+    margin-bottom: 25px;
+
+    white-space: pre-line;
+}
+
+
+/* =========================
+   LITTLE HEART
+   ========================= */
+
+.letter-popup::after {
+    content: "♥";
+
+    position: absolute;
+
+    right: 45px;
+
+    bottom: 30px;
+
+    color: #a83248;
+
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    transform: rotate(12deg);
+}
+
+
+/* =========================
+   CLOSE BUTTON
+   ========================= */
+
+.close {
+    position: absolute;
+
+    top: 15px;
+
+    right: 20px;
+
+    z-index: 5;
+
+    border: none;
+
+    background: transparent;
+
+    color: #60447a;
+
+    font-family: Georgia, serif;
+
+    font-size: 32px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.close:hover {
+    color: #a83248;
+
+    transform: scale(1.15) rotate(10deg);
+}
+
+
+/* =========================
+   PHONE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+
+    .hero::before {
+        left: 8%;
+    }
+
+
+    .hero::after {
+        right: 20px;
+    }
+
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+
+    .date {
+        font-size: 17px;
+    }
+
+
+    .subtitle {
+        font-size: 21px;
+    }
+
+
+    .button {
+        font-size: 21px;
+
+        width: 80%;
+
+        max-width: 300px;
+    }
+
+
+    .popup {
+        padding: 12px;
+    }
+
+
+    .popup-content {
+        width: 96%;
+
+        max-height: 90vh;
+
+        padding:
+            55px
+            25px
+            55px
+            50px;
+    }
+
+
+    .popup-content::before {
+        left: 32px;
+    }
+
+
+    .popup-content h2 {
+    color: #60447a;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 43px;
+
+    text-align: center;
+
+    margin-top: 0;
+
+    margin-bottom: 30px;
+
+    transform: rotate(-1deg);
+}
+
+    .letter-text p {
+        font-size: 17px;
+
+        line-height: 1.75;
+    }
+
+}
