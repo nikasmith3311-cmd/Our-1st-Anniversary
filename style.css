@@ -12,29 +12,16 @@ html {
 body {
     margin: 0;
 
-    color: #26352b;
+    color: #29382e;
 
     font-family: "Caveat", cursive;
 
-    background:
-        radial-gradient(
-            circle at 20% 20%,
-            rgba(92, 56, 112, 0.15),
-            transparent 25%
-        ),
-
-        radial-gradient(
-            circle at 80% 80%,
-            rgba(22, 73, 48, 0.15),
-            transparent 25%
-        ),
-
-        #eee9df;
+    background: #eee9df;
 }
 
 
 /* =========================
-   OPENING PAGE
+   HERO
    ========================= */
 
 .hero {
@@ -56,6 +43,8 @@ body {
 
     overflow: hidden;
 
+    text-align: center;
+
     background:
         repeating-linear-gradient(
             to bottom,
@@ -66,8 +55,6 @@ body {
         );
 }
 
-
-/* Notebook margin line */
 
 .hero::before {
     content: "";
@@ -81,33 +68,29 @@ body {
 
     width: 2px;
 
-    background: rgba(145, 48, 60, 0.35);
+    background: rgba(168, 50, 72, 0.3);
 }
 
 
-/* Notebook hearts */
-
-.hero::after {
-    content: "♥  ♡  ♥";
-
+.heart-decoration {
     position: absolute;
 
-    top: 35px;
+    top: 45px;
 
-    right: 45px;
+    right: 12%;
 
     color: #a83248;
 
     font-family: Georgia, serif;
 
-    font-size: 22px;
+    font-size: 32px;
 
-    transform: rotate(8deg);
+    transform: rotate(12deg);
 }
 
 
 /* =========================
-   DATE
+   HERO TEXT
    ========================= */
 
 .date {
@@ -117,20 +100,14 @@ body {
 
     letter-spacing: 2px;
 
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 
     transform: rotate(-1deg);
 }
 
 
-/* =========================
-   MAIN TITLE
-   ========================= */
-
 .hero h1 {
     color: #174b32;
-
-    font-family: "Caveat", cursive;
 
     font-size: 72px;
 
@@ -138,9 +115,9 @@ body {
 
     line-height: 1;
 
-    max-width: 850px;
-
     width: 100%;
+
+    max-width: 900px;
 
     margin: 0 auto;
 
@@ -152,10 +129,6 @@ body {
         2px 2px 0 rgba(96, 68, 122, 0.12);
 }
 
-
-/* =========================
-   SUBTITLE
-   ========================= */
 
 .subtitle {
     color: #594d58;
@@ -171,13 +144,13 @@ body {
 
 
 /* =========================
-   BUTTON
+   MAIN BUTTON
    ========================= */
 
 .button {
-    margin-top: 18px;
+    padding: 13px 30px;
 
-    padding: 12px 30px;
+    margin-top: 15px;
 
     border: 2px solid #174b32;
 
@@ -199,8 +172,6 @@ body {
         3px 4px 0 #60447a;
 
     transition: 0.2s ease;
-
-    transform: rotate(-1deg);
 }
 
 
@@ -208,8 +179,8 @@ body {
     background: #e5dbea;
 
     transform:
-        rotate(1deg)
-        translateY(-3px);
+        translateY(-3px)
+        rotate(1deg);
 
     box-shadow:
         5px 6px 0 #a83248;
@@ -217,7 +188,290 @@ body {
 
 
 /* =========================
-   POPUP BACKGROUND
+   COLLECTION
+   ========================= */
+
+.collection {
+    padding: 90px 8%;
+
+    box-sizing: border-box;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #f4f0e7 0px,
+            #f4f0e7 31px,
+            #cbd5d0 32px,
+            #f4f0e7 33px
+        );
+}
+
+
+/* =========================
+   SECTION HEADING
+   ========================= */
+
+.section-heading {
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto 60px;
+}
+
+
+.small-heading {
+    color: #a83248;
+
+    font-size: 20px;
+
+    margin-bottom: 5px;
+}
+
+
+.section-heading h2 {
+    color: #174b32;
+
+    font-size: 48px;
+
+    margin: 0;
+
+    transform: rotate(-1deg);
+}
+
+
+.section-heading > p:last-child {
+    color: #594d58;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-top: 15px;
+}
+
+
+/* =========================
+   THREE-COLUMN GRID
+   ========================= */
+
+.letter-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 35px;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   LETTER CARDS
+   ========================= */
+
+.letter-card {
+    position: relative;
+
+    min-height: 230px;
+
+    padding: 35px 28px 28px;
+
+    box-sizing: border-box;
+
+    background: #fffdf5;
+
+    border: 1px solid #d4cec1;
+
+    border-radius: 4px;
+
+    box-shadow:
+        5px 6px 0 rgba(96, 68, 122, 0.18);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    text-align: center;
+
+    transition: 0.25s ease;
+}
+
+
+.letter-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+
+.letter-card:nth-child(odd) {
+    transform: rotate(-1deg);
+}
+
+
+.letter-card:hover {
+    transform:
+        translateY(-7px)
+        rotate(0deg);
+
+    box-shadow:
+        8px 10px 0 rgba(96, 68, 122, 0.25);
+}
+
+
+/* Featured anniversary-era piece */
+
+.letter-card.featured {
+    border: 2px solid #174b32;
+
+    box-shadow:
+        6px 7px 0 #60447a;
+}
+
+
+/* =========================
+   CARD HEART
+   ========================= */
+
+.card-heart {
+    color: #a83248;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    position: absolute;
+
+    top: 12px;
+
+    right: 18px;
+
+    transform: rotate(10deg);
+}
+
+
+/* =========================
+   CARD TEXT
+   ========================= */
+
+.letter-card h3 {
+    color: #60447a;
+
+    font-size: 30px;
+
+    line-height: 1.05;
+
+    margin: 15px 0 10px;
+}
+
+
+.letter-card p {
+    color: #4d554f;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin: 0 0 20px;
+}
+
+
+/* =========================
+   CARD BUTTON
+   ========================= */
+
+.letter-card button {
+    padding: 9px 22px;
+
+    border: 1px solid #174b32;
+
+    border-radius: 6px;
+
+    background: #e8eee9;
+
+    color: #174b32;
+
+    font-family: "Caveat", cursive;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.letter-card button:hover {
+    background: #e5dbea;
+
+    color: #60447a;
+
+    border-color: #60447a;
+}
+
+
+/* =========================
+   CLOSING SECTION
+   ========================= */
+
+.closing {
+    padding: 100px 25px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    background: #174b32;
+
+    color: #fffdf5;
+}
+
+
+.closing h2 {
+    color: #e3d2ef;
+
+    font-size: 48px;
+
+    margin: 15px 0;
+}
+
+
+.closing p {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+.closing-hearts {
+    color: #e05a68;
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+
+    letter-spacing: 4px;
+}
+
+
+/* =========================
+   POPUPS
    ========================= */
 
 .popup {
@@ -237,7 +491,7 @@ body {
 
     box-sizing: border-box;
 
-    background: rgba(30, 27, 31, 0.65);
+    background: rgba(30, 27, 31, 0.68);
 
     opacity: 0;
 
@@ -255,7 +509,7 @@ body {
 
 
 /* =========================
-   LETTER
+   LETTER PAPER
    ========================= */
 
 .popup-content {
@@ -334,6 +588,8 @@ body {
 
     font-size: 43px;
 
+    text-align: center;
+
     margin-top: 0;
 
     margin-bottom: 30px;
@@ -371,10 +627,10 @@ body {
 
 
 /* =========================
-   LITTLE HEART
+   LETTER HEART
    ========================= */
 
-.letter-popup::after {
+.popup-content::after {
     content: "♥";
 
     position: absolute;
@@ -425,7 +681,30 @@ body {
 .close:hover {
     color: #a83248;
 
-    transform: scale(1.15) rotate(10deg);
+    transform:
+        scale(1.15)
+        rotate(10deg);
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 800px) {
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+
+    .letter-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
 }
 
 
@@ -445,18 +724,20 @@ body {
     }
 
 
-    .hero::after {
+    .heart-decoration {
         right: 20px;
     }
 
 
     .hero h1 {
-        font-size: 52px;
+        font-size: 48px;
     }
 
 
     .date {
         font-size: 17px;
+
+        letter-spacing: 1px;
     }
 
 
@@ -466,11 +747,55 @@ body {
 
 
     .button {
+        width: 85%;
+
+        max-width: 330px;
+
         font-size: 21px;
+    }
 
-        width: 80%;
 
-        max-width: 300px;
+    .collection {
+        padding: 65px 20px;
+    }
+
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+
+    .letter-grid {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        max-width: 400px;
+    }
+
+
+    .letter-card {
+        min-height: 210px;
+    }
+
+
+    .closing {
+        padding: 75px 25px;
+    }
+
+
+    .closing h2 {
+        font-size: 38px;
+    }
+
+
+    .closing p {
+        font-size: 16px;
     }
 
 
@@ -498,20 +823,9 @@ body {
 
 
     .popup-content h2 {
-    color: #60447a;
+        font-size: 36px;
+    }
 
-    font-family: "Caveat", cursive;
-
-    font-size: 43px;
-
-    text-align: center;
-
-    margin-top: 0;
-
-    margin-bottom: 30px;
-
-    transform: rotate(-1deg);
-}
 
     .letter-text p {
         font-size: 17px;
