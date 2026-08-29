@@ -3,56 +3,722 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Happy 1 Year</title>
+    <title>Our Special Day ❤️</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
+
 <body>
 
-    <!-- OPENING SCREEN -->
+    <!-- =========================
+         HERO / ANNIVERSARY
+         ========================= -->
 
     <section class="hero">
 
+        <div class="heart-decoration">♥</div>
+
         <p class="date">
-            August 30, 2025 - August 30, 2026
+            August 30, 2025 — August 30, 2026
         </p>
 
         <h1>
-            Happy 1 Year Anniversary, My Love 💜
+            Happy 1 Year Anniversary, My Love
         </h1>
 
         <p class="subtitle">
-            One year of memories, laughter, love, and us.
+            One year of memories, love, laughter, and us. ❤️
         </p>
 
-        <button class="button" onclick="openLetter()">
-            Open My Letter 💌
+        <button class="button" onclick="openLetter('anniversary')">
+            Open Your Special Letter 💌
         </button>
 
     </section>
 
 
-    <!-- LETTER POPUP -->
+    <!-- =========================
+         WRITING COLLECTION
+         ========================= -->
 
-    <div class="popup" id="letterPopup">
+    <section class="collection">
 
-        <div class="popup-content letter-popup">
+        <div class="section-heading">
 
-            <button class="close" onclick="closeLetter()">
+            <p class="small-heading">
+                A Collection of My Words
+            </p>
+
+            <h2>
+                Everything I've Written For You
+            </h2>
+
+            <p>
+                The words I've written as I've fallen deeper in love with you.
+            </p>
+
+        </div>
+
+
+        <div class="letter-grid">
+
+
+            <!-- 1. I THINK I'M FALLING -->
+
+            <div class="letter-card featured">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    I Think I'm Falling
+                </h3>
+
+                <p>
+                    The first piece I ever wrote for you.
+                </p>
+
+                <button onclick="openLetter('falling')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 2. HER -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Her
+                </h3>
+
+                <p>
+                    The words that came next.
+                </p>
+
+                <button onclick="openLetter('her')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 3. HEART LIKE MINE -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Heart Like Mine
+                </h3>
+
+                <p>
+                    A piece written from the heart.
+                </p>
+
+                <button onclick="openLetter('heart-like-mine')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 4. A TYPE OF LOVE -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    A Type of Love
+                </h3>
+
+                <p>
+                    A different kind of love.
+                </p>
+
+                <button onclick="openLetter('type-of-love')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 5. IRRESISTIBLE BEAUTY -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Irresistible Beauty
+                </h3>
+
+                <p>
+                    Words about what I see in you.
+                </p>
+
+                <button onclick="openLetter('irresistible-beauty')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 6. GIRLFRIEND PROPOSAL -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Will You Officially Be My Girlfriend?
+                </h3>
+
+                <p>
+                    A question asked a little late in our story.
+                </p>
+
+                <button onclick="openLetter('girlfriend-proposal')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 7. A YOUNG BEAUTIFUL BROWNSKIN WOMAN -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    A Young Beautiful Brownskin Woman
+                </h3>
+
+                <p>
+                    Your beauty and what lies beneath it.
+                </p>
+
+                <button onclick="openLetter('brownskin-woman')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 8. SECOND PART - TITLE TBD -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Your Eyes
+                </h3>
+
+                <p>
+                    The beauty in your eyes.
+                </p>
+
+                <button onclick="openLetter('your-eyes')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 9. I WANT YOU -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    I Want You
+                </h3>
+
+                <p>
+                    A Valentine's Day confession.
+                </p>
+
+                <button onclick="openLetter('i-want-you')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 10. WHY YOU? -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Why You?
+                </h3>
+
+                <p>
+                    Why my heart chose you.
+                </p>
+
+                <button onclick="openLetter('why-you')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 11. SPIRITUALLY DRAWN -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    Spiritually Drawn
+                </h3>
+
+                <p>
+                    Something deeper than words.
+                </p>
+
+                <button onclick="openLetter('spiritually-drawn')">
+                    Read
+                </button>
+
+            </div>
+
+
+            <!-- 12. THE BEAUTY IN ANOTHER -->
+
+            <div class="letter-card">
+
+                <span class="card-heart">♥</span>
+
+                <h3>
+                    The Beauty in Another
+                </h3>
+
+                <p>
+                    Finding beauty in someone else.
+                </p>
+
+                <button onclick="openLetter('beauty-in-another')">
+                    Read
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CLOSING MESSAGE
+         ========================= -->
+
+    <section class="closing">
+
+        <div class="closing-hearts">
+            ♥　♥　♥
+        </div>
+
+        <h2>
+            And this isn't the end.
+        </h2>
+
+        <p>
+            There's a lot of words I've had for you in such a short time.
+            I want to keep writing to you and keep expressing that love
+            through words and actions. My love for isn't doing anything but growing.
+            This isn't the last of my words, it's just the beginning.
+        </p>
+
+        <div class="closing-hearts">
+            ♥　♥　♥
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ANNIVERSARY LETTER
+         ========================= -->
+
+    <div class="popup" id="anniversary">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('anniversary')">
                 ×
             </button>
 
             <h2>
-                A Letter For You 💌
+                Happy 1 Year Anniversary, My Love ❤️
             </h2>
 
             <div class="letter-text">
 
                 <p>
                     Happy Anniversary my love. It's been a very long journey but we've made it to our first year together. Through all the ups and downs, the long nights and long mornings, the overthinking and nonstop noise in our heads, we made it. But this is not our last anniversary, very far from actually. I love you dearly and you mean so much to me. I've never been so in love with such a beautiful soul like yours. Your beauty is a testament to the time and care God takes when creating His children. You're a blessing I never thought I needed. Since you've been in my life, you've shown me how to be a better person, showed me what happiness truly looks like, and love really is. I am very grateful for you in every aspect. I have a best friend, lover, soulmate, and future all in one with you. You make me feel so complete. Here's to our first year and many more to come, sweetheart. I love you. 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         I THINK I'M FALLING
+         ========================= -->
+
+    <div class="popup" id="falling">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('falling')">
+                ×
+            </button>
+
+            <h2>
+                I Think I'm Falling
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Chat, it's happened again. I think I'm falling in love. I'm not falling in love with this person's appearance but everything about her. I'm still in that learning stage where I don't everything about her but I'm willing to learn to love her in every possible way. She loves the things I write, even if it were about heartbreak. She makes me laugh, smile, or nervous effortlessly. Her voice echos across the forest of my mind, bouncing of the trees like monkeys swinging through vines. Her features are engraved in the sky, making beautiful artwork. Her smile being the sun shining through clouds. Beautiful sunrays that brighten up my day. Her eyes being the clouds, full of love, longing, and searching for someone who isn't going to meet her at the surface but fall deeper with her. The rain being drops of love she shares everyday, in the smallest ways. Her lips are where the sky and ocean meet. Full lips that look good with and without the lip combo. Everything about her has been stuck with me like a gorgeous portrait sitting on the front wall of my room. 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         HER
+         ========================= -->
+
+    <div class="popup" id="her">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('her')">
+                ×
+            </button>
+
+            <h2>
+                Her
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    At first glance, I saw an evil, freakaleek, dom, gorgeous young brownskin woman. A young woman who is more than just a pretty face. Beauty covers every inch of her inside and out like blanket. A voice that sounds like an ethereal song I would have on repeat, never letting it leave my mind. A personality that wouldn’t let you think she’s never been boring or mean. A smart mouth that irritates me in a good way. Every time I look at her, I see a young woman I wouldn’t mind spending a lifetime with, I see someone who isn’t looking for surface level love but one that’s soul intertwining. Others may see her and think she’s a pretty face to entertain then leave alone. I don’t see her that way at all. I see a young woman so scared of falling in love due to the fear of being hurt. Someone who almost gave up on love due to our generation. I want to be the one to give her a fairy tale kind of love, not feel her with promises I received but we’re broken in a short amount of time. I want to be different for her and for a possible future with her in it. Showing her a love that doesn’t quit when things get hard, sharing memories that will remain forever. I want her and everything that comes with her. Attitude and all.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         HEART LIKE MINE
+         ========================= -->
+
+    <div class="popup" id="heart-like-mine">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('heart-like-mine')">
+                ×
+            </button>
+
+            <h2>
+                Heart Like Mine
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    A heart like mine is one that loves unapologetically to someone I've fallen deep for. Showing love in ways someone doesn't expect, giving to them when I don't habe much for myself, and never putting them in a position where they question the love I have for them. A heart like mine doesn't look for their quantities, but their qualities. A heart like mine longs for a soul tying kind of love. My heart longs for something far bigger than the tip of an iceberg. I want to fall deeper than just the bottom of the ocean. A heart like mine falls so deep for someone that it'll ifnore all the bad and put itself through everything just to make it work. My heart longs for someone to care of it and tend to it the way it tends to others. My heart doesn't allow itself to seek and point out all the bad but work through it. It searches for someone who doesn't just meet them in lust but in love and everything deeper. My heart searches for reminders of its' lover in song lyrics, in beautiful artwork, or even in the sunset. The longing for someone's attention and to be one of their priorities. A heart like mine isn't ordinary whatsoever but wants to have a long beautiful lasting relationship with someone who's willing to go through everything to make it work.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         A TYPE OF LOVE
+         ========================= -->
+
+    <div class="popup" id="type-of-love">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('type-of-love')">
+                ×
+            </button>
+
+            <h2>
+                A Type of Love
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Yall I want a type of love where I can admire her 24/7, consciously and unconsciously. A love where we can laugh about little things and talk shit about people. A love where we don’t question how much we mean to each other. I want a type of love that makes me want to grow as a person and never shrink. A type of love that doesn’t fail because our lives start to separate us. I want a type of love that doesn’t involve me leaving you or us having to split up because we’re hurting more than building. My heart would belong to you and your heart belonging to me, endless love and the constant pouring into each other. An endless flow of love like the river meeting the sea. My heart longs for a love that isn’t filled with promises that won’t get fulfilled. A promise isn’t a bad thing but I don’t want to feel as if you’re obligated to love me because of a promise you made. I want my love and our willing to make it through be strong enough to not have to promise anything. I want a type of love that goes beyond the bare minimum. I wonder if I’ve gotten that type of love, yet. All the moments me and my lover have shared in such a short time definitely made me feel a deep connection growing and the love that’s been sprouting with it. A tiny sapling planted when we first started talking that’s growing into a beautiful tree full of love. 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         IRRESISTIBLE BEAUTY
+         ========================= -->
+
+    <div class="popup" id="irresistible-beauty">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('irresistible-beauty')">
+                ×
+            </button>
+
+            <h2>
+                Irresistible Beauty
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Her beauty goes far beyond words. I feel as if her beauty isn’t something you can explanation or describe with day to day words like “beautiful” or “gorgeous,” nor compare it to the beauty in other things as well. She has the type of beauty that instantly attracts the ones around her. an irresistible type of beauty. Something that doesn’t go unnoticed no matter the setting or circumstance. A type of beauty that’ll stop you dead in your tracks to take a double take. Her beauty can’t be measured by the world’s beauty standards. From her beautiful melanated skin to her gorgeous face and down to her tiny feet, her beauty doesn’t go unnoticed. I find myself every single feature about her because not only is her beauty irresistible to me but my soul can’t seem to get enough of it. An irresistible beauty that isn’t just about her features or her body but her heart, soul, and mind.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         GIRLFRIEND PROPOSAL
+         ========================= -->
+
+    <div class="popup" id="girlfriend-proposal">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('girlfriend-proposal')">
+                ×
+            </button>
+
+            <h2>
+                Will You Officially Be My Girlfriend?
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    So, after like 4-5 months of not even knowing we weren't officially dating this is highkey a little awkward. No, it's not "normal" or "traditional" but it's our love story and I'd rather it be written in the weirdest way possible than following the lines in every fairy tale. After a long day of reflection, us not being official didn't matter/bother me because we're happy and we don't need a label to keep us that way but I want to officially make you my girlfriend, not just give you the title. You are a brilliant, intelligent, awespiring, and  gorgeous young woman. Finding you is the best possible thing that could ever happen to me. You show me love in various of ways. Whether we're shit-talking to each other, playing roblox, just talking, or just being in each other's presence. You've given me a type of peace that resides deep in my soul. You let me know that I'm more than just a pretty face and you've managed to give me better care and emotional support than most people. I love that you don't sugarcoat anything and you tell me what I need to hear. I've been committed to you since we became "unofficially official", maybe before that. There hasn't been a day where you haven't left my mind. You've been the only person for me for some months now and I'm glad to call you my lover. I want to show you love in unimaginable ways, give the world with only $20 in my pocket, and be a better person not only for you but for me and our future together as well. My love for you has grown an inexplicable amount. Days without you doesn't exist in my mind and a future without you, isn't a future to me at all. N'zeriyah Ashanti Aaliyah Symone "Thacker", I am committed to you, I care for you, I'll always support you, I'm in your corner forever, and a life without you feels meaningless. I love you in the most unexplainable way, my love for you will never stop growing. You are the sun in my dark world. Your voice is definetly music to my ears, your facial features are so gorgeous and appealing to me. You're an attractive young woman. Far more than a pretty face, your intelligence, mindset, how your learning to see things, how you care and show love, your personality, and even your smart ass mouth has attracted me. I've fallen for you in way that I don't think I'll ever be able to explain. So N'zeriyah, will you officially be my girlfriend, my lover, my pretty lady, and my baby? Will you officially place your heart in my hands and let me show it what tender and genuine care is? 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         BROWNSKIN WOMAN
+         ========================= -->
+
+    <div class="popup" id="brownskin-woman">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('brownskin-woman')">
+                ×
+            </button>
+
+            <h2>
+                A Young Beautiful Brownskin Woman
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    A young beautiful brownskin woman has caught my attention. Not just her appearance but everything that comes with her. I was at a place where I didn't think I could find somebody else or making any new connections until she came along. She changed my entire mind in such a short period of time. From the first facetime call til now I find myself sinking deeper for her. Some might say it's too early or wait a little bit longer, but there is no time on love. This young woman has rich beautiful skin that glows in the sun and in bathroom lighting. She has a face that I could admire all day. Beautiful brown eyes I want to get lost in. Those eyes that search deeper than the surface, looking at not only my heart but my mind and soul as well. A gorgeous smile that could brighten my day. A smile nobody has, like it was meant just for her. A  voice so soft and calming. The little things she says like, baby or even my name makes me smile without a second thought. The compliments she give is not the basic type like you'd hear from someone else but metaphors, or even poetry. She has a laugh that sends ripples through my mind and echo of the bouncing walls of an empty room that's starting to get filled with thoughts of her, moments, jokes, and messages. This young beautiful brownskin woman is probably going to have my heart in the next few months, this connection and bond we're forming is all too different from the ones before. It's an odd feeling but I love it.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         Your Eyes
+         ========================= -->
+
+    <div class="popup" id="your-eyes">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('your-eyes')">
+                ×
+            </button>
+
+            <h2>
+                Your Eyes
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Your eyes are beautiful. Two gorgeous brown pools I would love to drown in. A world I would love to get lost exploring in. I’m the pictures and on the phone, they catch my attention first. Low almond shaped eyes that I would love to just stare in and admire. An exploration I’m willing to take, no matter the distance, time, or effort. Eyes that compliments a beautiful smile, and facial features I could admire forever. An unforgettable sight, I would like to continue seeing in the future. 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         I WANT YOU
+         ========================= -->
+
+    <div class="popup" id="i-want-you">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('i-want-you')">
+                ×
+            </button>
+
+            <h2>
+                I Want You
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    If I’m being completely honest, I couldn’t tell you what I’d be doing without you. You’ve managed to quiet all of my thoughts, answer questions I’ve never asked out loud, show me what genuine love and care is. You’ve supported decisions I was unsure of and not once made me question if I’m enough for you. I love you wholeheartedly. I’ve been unsure of every decision I’ve made in the past but I’ve never been more certain on a future with you. N’zeriyah, you’ve made my days brighter, my chest feel 10 time lighter, my head more calm, and my body more relaxed than it’s ever been. Your love has shown me things I couldn’t possibly see for myself. You are an amazing, intelligent, loving, caring, and kind young woman. I love how you’re learning from my ways and finding different ways to go about things. I love your never ending jokes and constant wisdom. I love how you haven’t given up no matter how hard life got for you. I’m more than happy that you’re still here. Your smile shines brighter than the sun itself, your eyes are more beautiful than a sunset, you in general are just a gorgeous young woman in the making. You’re all I ever wanted. So, with all that being said, will you be my valentine?
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         WHY YOU?
+         ========================= -->
+
+    <div class="popup" id="why-you">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('why-you')">
+                ×
+            </button>
+
+            <h2>
+                Why You?
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Why you? A question I don’t think anybody will ever get the answer to. But because of my curious mind, I’ll answer to the best of my abilities. First off, I didn’t think you’d ever take me serious, nglllll but ummm I don’t know it was weird. As much as I fought myself about it, I was just balling out and trying to make connections without feelings attached. I wanted to get to know you on a genuine level because of the physical attraction I had for you. Sure there were other random but none of them peaked my interest. Our conversation kind of just flowed like we met before. It was a natural conversation, I felt like I could talk to you about anything in the early stages (I didn’t test that theory until later). I felt comfortable in your presence and I couldn’t understand why texting you felt so right. Also, after a couple of days and the poems we both shared to each other, I saw a young girl terrified of love and broken beyond measure. I didn’t necessarily wanna heal you, just wanted to show you genuine love and happiness. 
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SPIRITUALLY DRAWN
+         ========================= -->
+
+    <div class="popup" id="spiritually-drawn">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('spiritually-drawn')">
+                ×
+            </button>
+
+            <h2>
+                Spiritually Drawn
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    How do you explain to someone that you feel like you’re drawn to them. Not only is your heart drawn to them but your soul and mind as well. Your body yearns for their touch even if they’re far away. Your ears constantly listening to hear their voice even for split second. A soul that was so scared to reach out again made its way to the light. Scared of not being able to shine as bright. Reaching out for a hand that might not even be there. Drawn to a person who isn’t in their physical vicinity but spiritually feels as close as possible. Stuck inside this overlapping space where time is moving as slow as ever but the world stills around them. Drawn to someone who’s more scared of letting themselves love me without getting hurt again. Two souls, one space. Drawn to each other in ways no one can explain. Far apart physically but spiritually closer than ever.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         THE BEAUTY IN ANOTHER
+         ========================= -->
+
+    <div class="popup" id="beauty-in-another">
+
+        <div class="popup-content">
+
+            <button class="close" onclick="closeLetter('beauty-in-another')">
+                ×
+            </button>
+
+            <h2>
+                The Beauty in Another
+            </h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Finding someone you’re attracted to is easy but finding someone that makes that attraction broil deeper than the surface is rare. Finding the beauty in not just their face, but their body, mindset, soul, and their heart. I found the beauty in another’s everything. The pain she hides behind her smile, eyes that long and yearn for something real but scared to show themselves. I found the beauty in their heart; the chain wrapped around it with a lock and a key that she’s been holding onto for forever. Shaken hands that’s uncertain if they want to hand over the key. I found the beauty in all the little things. In that beauty, I also found a lover. Someone I want to always hold close. Despite the uncertainty, the avoidant attachment, and the constant what-ifs. I want that person to be my person and my lover for as long as possible. No promises, just two lovers falling for each other despite what they been through. I want our story to be written in the stars. I found the beauty in falling even if it is terrifying. I found the beauty in their wondering mind. I want to continue finding the beauty in my lover. The unconscious admiration of everything about them. I want to find the beauty in every part of them.
                 </p>
 
             </div>
